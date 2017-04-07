@@ -57,4 +57,4 @@ This is the Mongo DB page where you can find the password has been updated succe
 
 AWS Link:
 
-http://labassignment10.uipzfygpc.us-west-2.elasticbeanstalk.com/
+labassignment10.uipzfygpc.us-west-2.elasticbeanstalk.com/
